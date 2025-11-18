@@ -1,0 +1,105 @@
+:root{
+    --bg:#f6f7fb;
+    --card:#ffffff;
+    --muted:#6b7280;
+    --accent:#d92b20; /* rojo cálido */
+    --shadow: 0 6px 20px rgba(16,24,40,0.08);
+    --radius:12px;
+    --max-width:920px;
+    --gap:20px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+    margin:0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    background:linear-gradient(180deg,var(--bg),#ffffff);
+    color:#0f172a;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    padding:32px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:var(--gap);
+}
+
+.container{
+    width:100%;
+    max-width:var(--max-width);
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:18px;
+}
+.avatar{
+    width:88px;
+    height:88px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#fff 0%, #f3f4f6 100%);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:36px;
+    box-shadow:var(--shadow);
+    flex-shrink:0;
+}
+.hero-text h1{
+    margin:0 0 4px 0;
+    font-size:22px;
+    letter-spacing:0.2px;
+}
+.subtitle{
+    margin:0;
+    color:var(--muted);
+    font-size:14px;
+}
+
+/* Cards */
+.card{
+    background:var(--card);
+    border-radius:var(--radius);
+    padding:18px;
+    box-shadow:var(--shadow);
+    margin-bottom:16px;
+}
+
+.about p{margin:8px 0 0 0; line-height:1.6}
+
+/* Details grid */
+.details{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:16px;
+}
+.details h3{margin-top:0}
+.details ul{margin:6px 0 0 18px}
+
+/* Contact */
+.contact p{margin:6px 0 0 0; color:var(--muted)}
+
+/* Footer */
+.footer{
+    text-align:center;
+    color:var(--muted);
+    font-size:13px;
+    margin-top:6px;
+}
+
+/* Accent highlight example */
+.card h2, .card h3{
+    color:#0b1220;
+    margin-bottom:8px;
+}
+
+/* Responsive */
+@media (max-width:640px){
+    body{padding:20px}
+    .details{grid-template-columns:1fr}
+    .avatar{width:72px;height:72px;font-size:30px}
+}
